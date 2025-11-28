@@ -1,0 +1,49 @@
+{% extends 'starter-page.html' %}
+{% load static %}
+{% block title %} Booked appointments {% endblock %}
+
+{% block content %}
+
+   {% for message in messages%}
+     <p class="alert alert-success">{{message}}</p>
+   {% endfor %}
+   <h1 class="text-center"> List of Booked Appointment </h1>
+    <p><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Animi aperiam consectetur corporis debitis, distinctio harum illo incidunt iure praesentium quis quod, rerum sit unde. Accusamus ad cum cupiditate modi voluptate!</span><span>Asperiores at debitis delectus deleniti dolorum ea, explicabo fugit hic iste iure minus, nihil pariatur quas quasi quia recusandae repellendus rerum tempore temporibus, ullam! Atque beatae laborum molestiae odit sapiente!</span><span>Ea error est inventore laboriosam mollitia natus officiis totam voluptatem! Accusamus consectetur dicta dignissimos esse quibusdam. Aliquam, animi beatae corporis, cupiditate eum exercitationem explicabo nesciunt nobis quasi quis, quos sint.</span></p>
+
+    <table class="table table-dark">
+       <tr>
+           <th>Name</th>
+           <th>Email</th>
+           <th>Phone Number</th>
+           <th>Date & Time</th>
+           <th>Department</th>
+           <th>Doctor</th>
+           <th>Message</th>
+           <th>Action</th>
+       </tr>
+
+
+    {% for appointment in all %}
+        <tr>
+            <td>{{ appointment.name }}</td>
+            <td>{{ appointment.email }}</td>
+            <td>{{ appointment.phone }}</td>
+            <td>{{ appointment.datetime }}</td>
+            <td>{{ appointment.department }}</td>
+            <td>{{ appointment.doctor }}</td>
+            <td>{{ appointment.message }}</td>
+            <td>
+                <a href="/edit/{{ appointment.id }}" class="btn btn-primary">Edit</a>
+
+                <a href="/delete/{{ appointment.id }}" class="btn btn-danger">Delete</a>
+                <a href="" class="btn btn-success">Pay</a>
+            </td>
+
+        </tr>
+
+    {% endfor %}
+
+    </table>
+
+
+{% endblock %}

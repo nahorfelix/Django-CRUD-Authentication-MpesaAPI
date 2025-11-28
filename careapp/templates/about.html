@@ -1,0 +1,63 @@
+{% extends 'starter-page.html' %}
+{% load static %}
+
+
+
+{% block title %} About Us - CareBridge{% endblock %}
+
+
+{% block content %}
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+
+        <div class="row gy-4 gx-5">
+
+          <div class="col-lg-6 position-relative align-self-start" data-aos="fade-up" data-aos-delay="200">
+            <img src="{%static 'assets/img/about.jpg'%}" class="img-fluid" alt="">
+            <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox pulsating-play-btn"></a>
+          </div>
+
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+            <h3>About Us</h3>
+            <p>
+              Medilab is a modern healthcare facility dedicated to delivering high-quality medical services with compassion and integrity. Our goal is to provide accessible healthcare for individuals and families by combining expertise, advanced technology, and a patient-first approach.
+
+We pride ourselves on having a team of skilled doctors, nurses, and specialists who are committed to offering personalized treatment in a safe and comfortable environment. At Medilab, your health, safety, and well-being are our top priority.
+
+Our mission is to promote a healthier community by offering preventive care, accurate diagnostics, and effective medical treatment at affordable prices.
+            </p>
+            <ul>
+              <li>
+                <i class="fa-solid fa-vial-circle-check"></i>
+                <div>
+                  <h5>Comprehensive Medical Support</h5>
+                  <p>We offer complete healthcare solutions ranging from routine check-ups to specialized treatment. Our team ensures every patient receives the right support at every stage of their health journey.</p>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-pump-medical"></i>
+                <div>
+                  <h5>Trusted & Experienced Professionals</h5>
+                  <p>Our doctors, nurses, and specialists bring years of experience and dedication. We prioritize quality care, accurate diagnoses, and effective treatment for all our patients.</p>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-heart-circle-xmark"></i>
+                <div>
+                  <h5>Advanced Diagnostics & Technology</h5>
+                  <p>Medilab is equipped with modern diagnostic tools and medical equipment, enabling fast, precise, and reliable results to guide better treatment decisions.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+
+{% endblock %}
